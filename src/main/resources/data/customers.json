@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Test Name",
+    "contact": "12345",
+    "id": "test-id",
+    "username": "testuser",
+    "password": "password",
+    "role": "CUSTOMER"
+  }
+]

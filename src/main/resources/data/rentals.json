@@ -1,0 +1,29 @@
+[
+  {
+    "id": "189e33d4-978d-44f0-b465-b4188ecd85cc",
+    "customerId": "5572500b-7717-4b15-8842-6f51dd120f33",
+    "vehicleId": "688ec98f-d6ce-40a8-aa64-f1198bda3d39",
+    "startDate": "2026-01-28",
+    "endDate": "2026-02-06",
+    "totalCost": 18000.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "712c8e6d-8aec-414d-9b09-15ec0ee3adfc",
+    "customerId": "5572500b-7717-4b15-8842-6f51dd120f33",
+    "vehicleId": "45254ed6-bf1a-4c60-88d9-91a0ca282902",
+    "startDate": "2026-01-28",
+    "endDate": "2026-02-06",
+    "totalCost": 9000.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "8629cc87-9100-4d67-b4aa-6b7ba077667f",
+    "customerId": "5572500b-7717-4b15-8842-6f51dd120f33",
+    "vehicleId": "4f0fe39c-b0c4-4b9c-8b98-346b14918860",
+    "startDate": "2026-01-29",
+    "endDate": "2026-02-06",
+    "totalCost": 24000.0,
+    "status": "RETURNED"
+  }
+]

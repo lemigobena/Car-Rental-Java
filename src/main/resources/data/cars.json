@@ -1,0 +1,11 @@
+[
+  {
+    "type": "Sedan",
+    "ownerId": "admin-1",
+    "id": "car-1",
+    "make": "Toyota",
+    "model": "Camry",
+    "pricePerDay": 50.0,
+    "isAvailable": true
+  }
+]

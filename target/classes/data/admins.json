@@ -1,0 +1,30 @@
+[
+  {
+    "organizationType": "Company",
+    "id": "super-admin-1",
+    "username": "superadmin",
+    "password": "superadmin",
+    "role": "SUPER_ADMIN"
+  },
+  {
+    "organizationType": "Individual",
+    "id": "535c441d-818f-48de-ae0a-941ad33c46c4",
+    "username": "Tola",
+    "password": "tola",
+    "role": "ADMIN"
+  },
+  {
+    "organizationType": "Company",
+    "id": "db41797e-e493-4a94-a81d-6fcc74b2f9a7",
+    "username": "BMW",
+    "password": "bmw",
+    "role": "ADMIN"
+  },
+  {
+    "organizationType": "Company",
+    "id": "admin-1",
+    "username": "admin",
+    "password": "admin",
+    "role": "ADMIN"
+  }
+]
